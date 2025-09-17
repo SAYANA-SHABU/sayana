@@ -1,0 +1,49 @@
+:root {
+  --hero-bg: #1a1a2e;
+  --hero-text: #ffffff;
+  --about-bg: #f8f9fa;
+  --about-text: #212529;
+  --experience-bg: #ffffff;
+  --experience-text: #343a40;
+  --projects-bg: #f8f9fa;
+  --projects-text: #212529;
+  --contact-bg: #16213e;
+  --contact-text: #ffffff;
+  --font-family: 'Inter', sans-serif;
+}
+
+body {
+  font-family: var(--font-family);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Apply the theme colors to each section */
+#home {
+  background-color: var(--hero-bg);
+  color: var(--hero-text);
+}
+
+#about {
+  background-color: var(--about-bg);
+  color: var(--about-text);
+}
+
+#experience {
+  background-color: var(--experience-bg);
+  color: var(--experience-text);
+}
+
+#projects {
+  background-color: var(--projects-bg);
+  color: var(--projects-text);
+}
+
+#contact {
+  background-color: var(--contact-bg);
+  color: var(--contact-text);
+}
+
+
+

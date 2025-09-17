@@ -1,0 +1,208 @@
+.about-section {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 5rem 0;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  padding: 0 2rem;
+  align-items: center;
+}
+
+.about-content {
+  position: relative;
+  z-index: 2;
+}
+
+.about-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #2b2d42;
+  margin-bottom: 1.5rem;
+  background: rgba(43, 45, 66, 0.1);
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+}
+
+.tag-icon {
+  font-size: 1rem;
+}
+
+.about-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 2rem;
+  color: #2b2d42;
+}
+
+.highlight-text {
+  color: #59a6c7;
+  position: relative;
+  display: inline-block;
+}
+
+
+
+.about-paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.about-paragraph {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #4a5568;
+  position: relative;
+  padding-left: 2.5rem;
+}
+
+.paragraph-icon {
+  position: absolute;
+  left: 0;
+  top: 0.3rem;
+  color: #ef233c;
+  font-size: 1.3rem;
+}
+
+.highlight {
+  font-weight: 500;
+  color: #2b2d42;
+}
+
+.skills-section {
+  margin-bottom: 3rem;
+}
+
+.skills-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #2b2d42;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.skill-tag {
+  background: rgba(43, 45, 66, 0.1);
+  color: #2b2d42;
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.skill-tag:hover {
+  background: rgba(239, 35, 60, 0.1);
+  color: #ef233c;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.portfolio-button {
+  display: inline-block;
+  background: #2b2d42;
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.portfolio-button:hover {
+  background: #1a1b2e;
+  transform: translateY(-2px);
+}
+
+.download-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  background: #2369af;
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.download-button:hover {
+  background: #95abdd;
+  transform: translateY(-2px);
+}
+
+.download-icon {
+  font-size: 1rem;
+}
+
+.about-image-section {
+  position: relative;
+}
+
+.image-frame {
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+  border: 8px solid white;
+}
+
+.about-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(43, 45, 66, 0.1) 0%, rgba(43, 45, 66, 0.3) 100%);
+  mix-blend-mode: multiply;
+}
+
+
+@media (max-width: 768px) {
+  .about-container {
+    grid-template-columns: 1fr;
+    padding: 0 1.5rem;
+  }
+  
+  .about-title {
+    font-size: 2rem;
+  }
+  
+  .about-image-section {
+    margin-top: 3rem;
+    order: -1;
+  }
+  
+  .cta-buttons {
+    flex-direction: column;
+  }
+}
